@@ -33,3 +33,8 @@ The Dudley build runs `python3 scripts/assemble.py`. It keeps `book/dudley.md`
 as the opening and inserts scenes from `book/conversations.md` after matching
 sections of `book/original.md`. The build checks every original paragraph in
 order. Edit those sources directly. The assembled manuscript lives in build/.
+
+The 1.1.1 Dudley edition corrects the compiler’s address on the cover.
+Its manuscript is unchanged from e4cf2e4b. Use the artwork in
+`cover/rattle-cover.png` for this edition and keep the Team cover
+for the original edition.
