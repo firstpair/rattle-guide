@@ -81,7 +81,7 @@ Start with the second clause. On the empty list there’s nowhere for a match to
 
 There are two functions on the table. We can keep the slow one as a specification. Then we have a useful theorem to aim for. Under conditions we’ll spell out, the quick one gives the same answer as the slow one.
 
-We could do that proof in Lean too. The Rattle repository even includes a [compiler proved in Lean](https://github.com/anthropics/rattle/blob/3237c1496bb7566637d2bacf51c67d8c984d4e56/x86-model/x86-demo) whose theorem reaches x86 machine code. If you like Lean, go and see how far it gets.
+We could do that proof in Lean too. The Rattle repository even includes a [compiler proved in Lean](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56/x86-model/x86-demo) whose theorem reaches x86 machine code. If you like Lean, go and see how far it gets.
 
 Rattle’s own compiler generates obligations in **AnTT**, the proof assistant used for its program logic and backend proofs. AnTT checks and caches individual declarations. Its designers favored predictable proof search even where that costs the writer extra annotations. A Lean theorem would need a checked connection to the particular obligation AnTT asks us to discharge.
 
