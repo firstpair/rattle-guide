@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "bookRoot": "book",
-  "manuscript": "book/dudley.md",
+  "manuscript": "build/dudley/book.md",
   "metadata": "metadata.dudley.yaml",
   "stem": "rattle-guide-dudley",
   "version": {
     "source": "literal",
-    "value": "1.0.1"
+    "value": "1.1.0"
   },
   "edition": "full",
   "dist": "dist-dudley",
@@ -33,5 +33,8 @@
   "headboardImage": "cover/rattle-headboard.png",
   "html": {
     "splitLevel": 2
+  },
+  "hooks": {
+    "prepare": "python3 scripts/assemble.py"
   }
 }
