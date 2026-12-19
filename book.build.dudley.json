@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "bookRoot": "book",
+  "manuscript": "book/dudley.md",
+  "metadata": "metadata.dudley.yaml",
+  "stem": "rattle-guide-dudley",
+  "version": {
+    "source": "literal",
+    "value": "1.0.0"
+  },
+  "edition": "full",
+  "dist": "dist-dudley",
+  "buildDir": "build/dudley",
+  "primaryFormat": "typst",
+  "mobi": false,
+  "pandoc": {
+    "reader": "gfm",
+    "tocDepth": 2,
+    "numberSections": false
+  },
+  "pdf": {
+    "coverImage": "cover/rattle-cover.png",
+    "coverWidth": "7.333333in",
+    "coverHeight": "11in"
+  },
+  "epub": {
+    "args": [
+      "--epub-cover-image",
+      "${repoRoot}/cover/rattle-cover.png"
+    ],
+    "imprint": true
+  },
+  "headboardImage": "cover/rattle-headboard.png",
+  "html": {
+    "splitLevel": 2
+  }
+}
