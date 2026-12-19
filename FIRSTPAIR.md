@@ -16,6 +16,7 @@ From this directory run both commands on a clean pushed revision.
 ```sh
 ~/src/firstpair/publishing/scripts/build-library-book.sh --repo-root "$PWD"
 ~/src/firstpair/publishing/scripts/build-library-book.sh --repo-root "$PWD" --config book.build.dudley.json
+cp metadata.dudley.yaml dist-dudley/metadata.yaml
 ```
 
 ## Publish
