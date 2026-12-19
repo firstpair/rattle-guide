@@ -6,7 +6,7 @@
   "stem": "rattle-guide",
   "version": {
     "source": "literal",
-    "value": "1.0.0"
+    "value": "1.0.1"
   },
   "edition": "full",
   "dist": "dist",
@@ -19,14 +19,14 @@
     "numberSections": false
   },
   "pdf": {
-    "coverImage": "cover/rattle-cover.png",
+    "coverImage": "cover/rattle-guide-cover-team.png",
     "coverWidth": "7.333333in",
     "coverHeight": "11in"
   },
   "epub": {
     "args": [
       "--epub-cover-image",
-      "${repoRoot}/cover/rattle-cover.png"
+      "${repoRoot}/cover/rattle-guide-cover-team.png"
     ],
     "imprint": true
   },
